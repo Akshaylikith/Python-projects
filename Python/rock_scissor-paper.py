@@ -8,7 +8,7 @@ import random
 # elif you_choice=='s':
 #     print('✂️')
 
-# instead use Dictonary 
+# instead use Dictonaries
 emojis={'r':'🪨','p':'📄','s':'✂️'}
 choices=('r','p','s')
 while True:

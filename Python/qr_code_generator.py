@@ -1,4 +1,4 @@
-import qrcode 
+import qrcode # install pillow as it creates file in jpg or png if using qrcode module
 data=input('Enter the Url here:').strip()
 filename=input('Enter the file name to be created:').strip()
 
